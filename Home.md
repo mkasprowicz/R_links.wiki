@@ -15,6 +15,11 @@ http://rpubs.com/hrbrmstr/taucharts -- wykresy htmlwidgets
 Regex generator:
 https://regexr.com/
 
+Tutorial w rstudio
+https://swirlstats.com/faq.html
+
+Blog:
+https://bookdown.org/yihui/blogdown/
 
 Różne:
 https://www.computerworld.com/article/3184778/data-analytics/6-useful-r-functions-you-might-not-know.html 
