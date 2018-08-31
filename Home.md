@@ -1,5 +1,10 @@
+DataTable
+https://cran.r-project.org/web/packages/data.table/vignettes/datatable-intro.html
+
 Visual:
 https://github.com/thomasp85/patchwork -- układ wykresów 
+http://www.sthda.com/english/rpkgs/ggpubr/
+http://www.sthda.com/english/articles/24-ggpubr-publication-ready-plots/81-ggplot2-easy-way-to-mix-multiple-graphs-on-the-same-page/
 https://rstudio.github.io/dygraphs/index.html -- wykresy timeseries
 
 http://jkunst.com/highcharter/index.html --wykresy JS
